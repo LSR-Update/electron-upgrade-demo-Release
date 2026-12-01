@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "app": "electron-upgrade-demo",
+  "version": "0.2.0",
+  "release_date": "2026-12-01",
+  "channel": "stable",
+  "changelog": {
+    "added": [
+      "updateService 双源清单竞速与逐源容错下载"
+    ],
+    "changed": [
+      "升级界面进度与日志呈现优化"
+    ],
+    "fixed": [],
+    "removed": []
+  },
+  "packages": [
+    {
+      "name": "electron-upgrade-demo-0.2.0.zip",
+      "kind": "portable",
+      "os": "win-x64",
+      "size": 114957491,
+      "sha256": "d56dc476ff49a04dfc6f589ff5b203d3f0ec69f26d05d067fdab0953451cb2eb",
+      "urls": [
+        "https://github.com/LSR-Update/electron-upgrade-demo-Release/releases/download/v0.2.0/electron-upgrade-demo-0.2.0.zip"
+      ],
+      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/HrtobmFJxowu6Kx9gwkcVPkZnQh"
+    }
+  ]
+}
