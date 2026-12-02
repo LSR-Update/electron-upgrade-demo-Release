@@ -21,11 +21,11 @@
       "kind": "portable",
       "os": "win-x64",
       "size": 114958832,
-      "sha256": "8edabb8d53b65ae1fb3324e2029b481265d5453ae48e1b0d691ef9537bc3c186",
+      "sha256": "82fdb5fc91b16b4b01277b0356d4354090463b9d709437eed3fdd25391e7875c",
       "urls": [
         "https://github.com/LSR-Update/electron-upgrade-demo-Release/releases/download/v0.2.1/electron-upgrade-demo-0.2.1.zip"
       ],
-      "manual": ""
+      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/HrtobmFJxowu6Kx9gwkcVPkZnQh"
     }
   ]
 }
