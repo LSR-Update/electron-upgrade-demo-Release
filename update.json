@@ -17,15 +17,15 @@
   },
   "packages": [
     {
-      "name": "electron-upgrade-demo-0.2.1.zip",
-      "kind": "portable",
+      "name": "electron-upgrade-demo-setup-0.2.1.exe",
+      "kind": "installer",
       "os": "win-x64",
-      "size": 114958832,
-      "sha256": "82fdb5fc91b16b4b01277b0356d4354090463b9d709437eed3fdd25391e7875c",
+      "size": 83821832,
+      "sha256": "1edd52bd3f9c338a9395781630495014dab0bfb80be3f2cc5a236499fa013746",
       "urls": [
-        "https://github.com/LSR-Update/electron-upgrade-demo-Release/releases/download/v0.2.1/electron-upgrade-demo-0.2.1.zip"
+        "https://github.com/LSR-Update/electron-upgrade-demo-Release/releases/download/v0.2.1/electron-upgrade-demo-setup-0.2.1.exe"
       ],
-      "manual": "https://xcn1q8iwjtq1.feishu.cn/file/HrtobmFJxowu6Kx9gwkcVPkZnQh"
+      "manual": ""
     }
   ]
 }
