@@ -20,8 +20,8 @@
       "name": "electron-upgrade-demo-setup-0.2.1.exe",
       "kind": "installer",
       "os": "win-x64",
-      "size": 83821832,
-      "sha256": "1edd52bd3f9c338a9395781630495014dab0bfb80be3f2cc5a236499fa013746",
+      "size": 83821672,
+      "sha256": "09a3ee3c57ff05e8e806c773ac7a86a8b878c376ec175c59f808c3bfb87f1d44",
       "urls": [
         "https://github.com/LSR-Update/electron-upgrade-demo-Release/releases/download/v0.2.1/electron-upgrade-demo-setup-0.2.1.exe"
       ],
